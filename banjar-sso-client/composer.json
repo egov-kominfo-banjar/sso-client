@@ -1,0 +1,39 @@
+{
+    "name": "banjarkab/sso-client",
+    "description": "SSO Client Package untuk integrasi dengan SSO Banjar Kabupaten (sso.banjarkab.go.id)",
+    "keywords": ["laravel", "sso", "banjarkab", "authentication"],
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://github.com/egov-kominfo-banjar/sso-client",
+    "authors": [
+        {
+            "name": "Pemkab Banjar",
+            "email": "admin@banjarkab.go.id"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/egov-kominfo-banjar/sso-client/issues",
+        "source": "https://github.com/egov-kominfo-banjar/sso-client"
+    },
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "illuminate/http": "^10.0|^11.0|^12.0",
+        "illuminate/routing": "^10.0|^11.0|^12.0",
+        "illuminate/database": "^10.0|^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Banjarkab\\SsoClient\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Banjarkab\\SsoClient\\SsoClientServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
